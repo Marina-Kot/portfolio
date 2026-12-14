@@ -1037,7 +1037,7 @@ document.querySelectorAll('.nav-link').forEach((link) => {
       featured: false,
       category: 'print',
       categoryLabel: 'Презентация.Геймификация',
-      coverImg: 'img/mastergalaktika-01.jpg',
+      coverImg: 'img/mastergalaktika-01.JPG',
       title: '«Путешествие по Мастергалактике» — интерактивный квест (MegaLife)',
       shortDesc:
         'Интерактивная образовательная презентация-игра на 48 слайдов для академии IQ MegaLife. Космический сюжет, кастомные иллюстрации ракеты, кабины пилота и трёх планет профессий, а также финальный квиз с подсчётом баллов...',
@@ -1053,14 +1053,14 @@ document.querySelectorAll('.nav-link').forEach((link) => {
           'Для проекта разработана целостная визуальная система: космический фон, ракета с персонажами, интерьер кабины пилота, иллюстрации планет и героев, анимационные переходы и финальный интерактивный квиз «Мастер-марафон» с механикой подсчёта баллов.'
         ],
         pages: [
-          { src: 'img/mastergalaktika-01.jpg', pageNum: 1, caption: 'Слайд 1 — Обложка «Путешествие по Мастергалактике»' },
-          { src: 'img/mastergalaktika-02.jpg', pageNum: 4, caption: 'Кабина пилота — интерактивный пульт управления ракетой' },
-          { src: 'img/mastergalaktika-03.jpg', pageNum: 8, caption: 'Навигация — подлёт и прицел на Планету Мотоциклиус' },
-          { src: 'img/mastergalaktika-04.jpg', pageNum: 12, caption: 'Планета Мотоциклиус — профессия инструктора по вождению' },
-          { src: 'img/mastergalaktika-05.jpg', pageNum: 22, caption: 'Планета Фемида — профессия судьи' },
-          { src: 'img/mastergalaktika-06.jpg', pageNum: 32, caption: 'Планета Тракторис — профессия тракториста' },
-          { src: 'img/mastergalaktika-07.jpg', pageNum: 39, caption: 'Интерактивное игровое задание на планете' },
-          { src: 'img/mastergalaktika-08.jpg', pageNum: 45, caption: 'Финальный квиз «Мастер-марафон» с подсчётом баллов' }
+          { src: 'img/mastergalaktika-01.JPG', pageNum: 1, caption: 'Слайд 1 — Обложка «Путешествие по Мастергалактике»' },
+          { src: 'img/mastergalaktika-02.JPG', pageNum: 4, caption: 'Кабина пилота — интерактивный пульт управления ракетой' },
+          { src: 'img/mastergalaktika-03.JPG', pageNum: 8, caption: 'Навигация — подлёт и прицел на Планету Мотоциклиус' },
+          { src: 'img/mastergalaktika-04.JPG', pageNum: 12, caption: 'Планета Мотоциклиус — профессия инструктора по вождению' },
+          { src: 'img/mastergalaktika-05.JPG', pageNum: 22, caption: 'Планета Фемида — профессия судьи' },
+          { src: 'img/mastergalaktika-06.JPG', pageNum: 32, caption: 'Планета Тракторис — профессия тракториста' },
+          { src: 'img/mastergalaktika-07.JPG', pageNum: 39, caption: 'Интерактивное игровое задание на планете' },
+          { src: 'img/mastergalaktika-08.JPG', pageNum: 45, caption: 'Финальный квиз «Мастер-марафон» с подсчётом баллов' }
         ]
       },
       gallery: []
