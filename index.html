@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Марина Котелевская — Графический дизайнер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ШАПКА САЙТА -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="На главную">
+        <img src="img/pixel-logo.png" alt="Pixel Logo" class="logo-img">
+      </a>
+
+      <!-- Навигация пиксельным шрифтом -->
+      <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="mainNav">
+        <a href="#about" class="nav-link" aria-label="Обо мне">
+          <img src="img/Pixel_about_me.png" alt="Обо мне" class="nav-img">
+        </a>
+        <a href="#works" class="nav-link" aria-label="Работы">
+          <img src="img/Pixel_works.png" alt="Работы" class="nav-img nav-img--works">
+        </a>
+        <a href="#approach" class="nav-link" aria-label="Подход">
+          <img src="img/Pixel_approach.png" alt="Подход" class="nav-img">
+        </a>
+        <a href="#services" class="nav-link" aria-label="Услуги">
+          <img src="img/Pixel_services.png" alt="Услуги" class="nav-img nav-img--services">
+        </a>
+        <a href="#reviews" class="nav-link" aria-label="Отзывы">
+          <img src="img/Pixel_reviews.png" alt="Отзывы" class="nav-img">
+        </a>
+        <a href="#contacts" class="nav-link" aria-label="Контакты">
+          <img src="img/Pixel_contacts.png" alt="Контакты" class="nav-img">
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ПЕРВЫЙ ЭКРАН (HERO) -->
+  <main>
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-card">
+
+          <!-- Верхняя полоса: 20/26 слева, заголовок справа и красная линия во всю ширину -->
+          <div class="hero-top-row">
+            <div class="hero-year-desktop">
+              <img src="img/pixel_20.png" alt="20" class="year-img">
+              <img src="img/pixel_26.png" alt="26" class="year-img">
+            </div>
+
+            <h1 class="hero-title">
+              <span class="title-top">Графический</span>
+              <span class="title-bottom">дизайнер</span>
+            </h1>
+          </div>
+
+          <!-- Красная линия от начала до конца под "Графический дизайнер" и "20 26" -->
+          <div class="hero-red-line"></div>
+
+          <!-- Нижняя часть карточки: фото слева, имя/описание/кнопки справа -->
+          <div class="hero-bottom-row">
+            <div class="hero-visual">
+              <img src="img/pixel_20_mobile.png" alt="20" class="year-mobile year-mobile-left">
+              <img src="img/hero-photo.png" alt="Марина Котелевская" class="hero-photo">
+              <img src="img/pixel_26_mobile.png" alt="26" class="year-mobile year-mobile-right">
+            </div>
+
+            <div class="hero-info">
+              <div class="hero-name">
+                <span class="name-surname">Котелевская</span>
+                <span class="name-first">Марина</span>
+              </div>
+
+              <p class="hero-subtitle">
+                Создаю сильные визуальные системы:<br>
+                <span class="subtitle-one-line">от айдентики и упаковки до сложных иллюстративных концепций.</span>
+              </p>
+
+              <p class="hero-tagline desktop-tagline">
+                Академическая база <strong>+</strong> современный подход.
+              </p>
+
+              <div class="hero-tagline mobile-tagline">
+                <span>Академическая база</span>
+                <span class="tagline-plus">+</span>
+                <span>современный подход.</span>
+              </div>
+
+              <div class="hero-buttons">
+                <a href="#works" class="btn btn-primary">Смотреть работы</a>
+                <a href="#contacts" class="btn btn-outline">Связаться</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ «ОБО МНЕ» -->
+    <section class="about" id="about">
+      <div class="container about-container">
+        <!-- Шапка раздела: баннер и заголовки -->
+        <div class="about-header">
+          <img
+            src="img/Pixel_about_banner.png"
+            alt="Обо мне"
+            class="about-banner"
+          />
+          <img
+            src="img/Pixel_strongbase.png"
+            alt="Сильная база."
+            class="about-heading-img about-heading-strong"
+          />
+          <img
+            src="img/Pixel_Excellentimplementation.png"
+            alt="Точная реализация."
+            class="about-heading-img about-mobile-implementation"
+          />
+        </div>
+
+        <!-- Выпадающий контент раздела -->
+        <div class="about-dropdown">
+          <!-- Основная сетка контента -->
+          <div class="about-grid">
+            <!-- Левая колонка: биография и подход -->
+            <div class="about-bio">
+              <p>
+                Меня зовут Марина.<br />
+                Я графический дизайнер и&nbsp;цифровой иллюстратор.
+              </p>
+              <p>
+                Сочетаю сильную академическую базу с&nbsp;современным подходом к&nbsp;дизайну.
+                Люблю чистые и&nbsp;продуманные решения с&nbsp;характером, но&nbsp;без&nbsp;лишнего
+                визуального шума.
+              </p>
+              <p>
+                Работаю с&nbsp;айдентикой, упаковкой, иллюстрацией, полиграфией и&nbsp;другими
+                направлениями графического дизайна. Комфортно чувствую себя как
+                в&nbsp;создании цельных визуальных систем, так&nbsp;и&nbsp;в&nbsp;точечных
+                задачах.
+              </p>
+              <p>
+                Открыта к&nbsp;сотрудничеству и&nbsp;новым проектам. Буду рада обсудить задачи.
+              </p>
+            </div>
+
+            <!-- Значок для мобильной версии -->
+            <div class="about-mobile-badge-wrap">
+              <img
+                src="img/pixel-mobile-badge.png"
+                alt=""
+                class="about-mobile-badge"
+                aria-hidden="true"
+              />
+            </div>
+
+            <!-- Правая колонка: список, теги и финальная фраза -->
+            <div class="about-side">
+              <ul class="about-list">
+                <li>
+                  Художественная школа с отличием (2017) + диплом «Дизайн (по
+                  отраслям)» (2021);
+                </li>
+                <li>
+                  Производственные компетенции: техническое исполнение, авторский
+                  надзор и управление коллективом;
+                </li>
+                <li>
+                  Программа «Графический дизайнер от нуля до PRO» — Skillfactory, 493
+                  ак. часа (2026). Специализация: айдентика и дизайн упаковки;
+                </li>
+                <li>
+                  Полный цикл работы: от концепта и стратегии до готовых файлов под
+                  печать и производство (включая работу с творческими коллективами над
+                  дизайном упаковки);
+                </li>
+                <li>
+                  Стажировка в IQ-центре MegaLife (графический дизайнер образовательных
+                  программ, 120 часов).
+                </li>
+              </ul>
+
+              <div class="about-tags">
+                <span class="about-tag">Illustrator</span>
+                <span class="about-tag">Photoshop</span>
+                <span class="about-tag">After Effects</span>
+                <span class="about-tag">InDesign</span>
+                <span class="about-tag">Blender</span>
+                <span class="about-tag">Figma</span>
+                <span class="about-tag">Айдентика</span>
+                <span class="about-tag">Упаковка</span>
+                <span class="about-tag">Иллюстрации</span>
+                <span class="about-tag">Полиграфия</span>
+                <span class="about-tag">Презентации</span>
+                <span class="about-tag">Типографика</span>
+              </div>
+
+              <div class="about-footer-img-wrap">
+                <img
+                  src="img/Pixel_Excellentimplementation.png"
+                  alt="Точная реализация."
+                  class="about-heading-img about-heading-implementation"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- БАННЕР С ЛОГО И ЦИТАТОЙ ПОСЛЕ РАЗДЕЛА «ОБО МНЕ» -->
+    <div class="pixel-quote-section">
+      <div class="container pixel-quote-container">
+        <img
+          src="img/pixel-banner.png"
+          alt="Pixel — Символ становления и характера"
+          class="pixel-quote-img pixel-quote-img--desktop"
+        />
+        <img
+          src="img/pixel-banner_mobile.png"
+          alt="Pixel — Символ становления и характера"
+          class="pixel-quote-img pixel-quote-img--mobile"
+        />
+      </div>
+    </div>
+
+    <!-- РАЗДЕЛ «РАБОТЫ» -->
+    <section class="works" id="works">
+      <div class="container works-container">
+        <div class="works-header">
+          <img
+            src="img/Pixel_works_banner.png"
+            alt="Работы"
+            class="works-banner"
+          />
+          <div class="works-badge">Избранные проекты</div>
+        </div>
+
+        <!-- Сетка 2x2 избранных проектов -->
+        <div class="works-featured-grid" id="worksFeaturedGrid"></div>
+
+        <!-- Переключатель категорий «Мои работы» -->
+        <div class="works-categories-bar">
+          <span class="works-categories-label">Мои работы:</span>
+          <div class="works-categories-list" role="tablist" aria-label="Категории работ">
+            <button type="button" class="works-cat-btn" data-category="branding">Брендинг</button>
+            <button type="button" class="works-cat-btn" data-category="packaging">Упаковка</button>
+            <button type="button" class="works-cat-btn" data-category="illustration">Иллюстрации</button>
+            <button type="button" class="works-cat-btn" data-category="print">Полиграфия</button>
+          </div>
+        </div>
+
+        <!-- Раскрывающийся блок выбранной категории -->
+        <div class="works-category-panel" id="worksCategoryPanel" hidden>
+          <div class="works-category-head">
+            <h3 class="works-category-title" id="worksCategoryTitle">Категория</h3>
+            <button type="button" class="works-close-btn" id="closeCategoryBtn">
+              Скрыть
+            </button>
+          </div>
+          <div class="works-category-grid" id="worksCategoryGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ «ПОДХОД» -->
+    <section class="approach" id="approach">
+      <div class="approach-line" aria-hidden="true"></div>
+      <div class="container approach-container">
+        <div class="approach-header">
+          <img
+            src="img/Pixel_approach_banner.png"
+            alt="Подход"
+            class="approach-banner"
+          />
+        </div>
+
+        <div class="approach-grid">
+          <!-- Карточка: на десктопе 01, на мобильном 02 -->
+          <article class="approach-card approach-card--concept">
+            <div class="approach-card__head">
+              <img
+                src="img/pixel_01.png"
+                alt="01"
+                class="approach-num approach-num--desktop"
+              />
+              <img
+                src="img/pixel_02_mobile.png"
+                alt="02"
+                class="approach-num approach-num--mobile"
+              />
+              <h3 class="approach-card__title">Концептуальность</h3>
+            </div>
+            <div class="approach-card__body">
+              <p>Не делаю графику ради графики.</p>
+              <p>
+                В основу каждого знака, паттерна или иллюстрации закладываю
+                метафору и&nbsp;бизнес-задачу.
+              </p>
+              <p>
+                Дизайн транслирует характер бренда и&nbsp;отстраивает его
+                от&nbsp;конкурентов.
+              </p>
+            </div>
+          </article>
+
+          <!-- Карточка: на десктопе 02, на мобильном 01 -->
+          <article class="approach-card approach-card--tech">
+            <div class="approach-card__head">
+              <img
+                src="img/pixel_02.png"
+                alt="02"
+                class="approach-num approach-num--desktop"
+              />
+              <img
+                src="img/pixel_01_mobile.png"
+                alt="01"
+                class="approach-num approach-num--mobile"
+              />
+              <h3 class="approach-card__title">Технический перфекционизм</h3>
+            </div>
+            <div class="approach-card__body">
+              <p>
+                Строгая модульная сетка, выверенная геометрия контуров
+                и&nbsp;баланс негативного пространства.
+              </p>
+              <p>
+                Логотипы и&nbsp;графика сохраняют безупречную читаемость
+                в&nbsp;любом масштабе: от&nbsp;фасадных вывесок до&nbsp;фавикона
+                16×16&nbsp;px.
+              </p>
+            </div>
+          </article>
+
+          <!-- Карточка: 03 и на десктопе, и на мобильном -->
+          <article class="approach-card approach-card--prod">
+            <div class="approach-card__head">
+              <img
+                src="img/pixel_03.png"
+                alt="03"
+                class="approach-num approach-num--desktop"
+              />
+              <img
+                src="img/pixel_03_mobile.png"
+                alt="03"
+                class="approach-num approach-num--mobile"
+              />
+              <h3 class="approach-card__title">Готовность к&nbsp;производству</h3>
+            </div>
+            <div class="approach-card__body">
+              <p>
+                Понимаю физику материалов, стандарты CMYK/Pantone, вылеты
+                и&nbsp;технологические ограничения.
+              </p>
+              <p>
+                Готовлю чистые файлы к&nbsp;раскладке и&nbsp;тиражу, закрывая
+                проект от&nbsp;первых эскизов до&nbsp;авторского надзора
+                в&nbsp;типографии.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ «УСЛУГИ» -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="services-header">
+          <div class="services-header__line" aria-hidden="true"></div>
+          <img src="img/Pixel_services.png" alt="Услуги" class="services-header__img">
+        </div>
+
+        <div class="services-grid">
+          <!-- Услуга 01 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <img src="img/pixel_01.png" alt="01" class="service-card__num">
+              <h3 class="service-card__title">Разработка айдентики и&nbsp;фирменного стиля</h3>
+              <p class="service-card__desc">
+                Создание визуальной системы бренда с нуля или комплексный редизайн. Дизайн, который выделяет бизнес среди конкурентов.
+              </p>
+            </div>
+
+            <div class="service-card__details">
+              <h4 class="service-card__subtitle">Что входит:</h4>
+              <ul class="service-card__list">
+                <li>Анализ ниши, поиск метафоры и концепции знака</li>
+                <li>Основная и адаптивные версии логотипа (построение по модульной сетке)</li>
+                <li>Фирменная палитра (CMYK, RGB, Pantone) и шрифтовые пары</li>
+                <li>Базовые носители: визитки, деловая документация, бейджи, мерч</li>
+                <li>Гайдлайн (Brandbook) с правилами использования стиля</li>
+              </ul>
+              <h4 class="service-card__result-label">Результат:</h4>
+              <p class="service-card__result-text">
+                Векторные исходники (AI, EPS, SVG), PDF-гайдлайн и файлы, готовые к внедрению.
+              </p>
+            </div>
+
+            <button type="button" class="service-card__toggle" aria-expanded="false">Подробнее</button>
+          </article>
+
+          <!-- Услуга 02 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <img src="img/pixel_02.png" alt="02" class="service-card__num">
+              <h3 class="service-card__title">Дизайн упаковки и&nbsp;этикетки</h3>
+              <p class="service-card__desc">
+                Проектирование тиражной упаковки, которая привлекает внимание на полке и решает коммерческие задачи бренда.
+              </p>
+            </div>
+
+            <div class="service-card__details">
+              <h4 class="service-card__subtitle">Что входит:</h4>
+              <ul class="service-card__list">
+                <li>Концепция визуальной дифференциации вкусов / линеек</li>
+                <li>Разработка уникальной графики, паттернов или сюжетных иллюстраций</li>
+                <li>Вёрстка технических и нормативных блоков (состав, штрихкоды, знаки сертификации)</li>
+                <li>Адаптация под разные форм-факторы: дой-пак, банки, коробки, саше, бутылки</li>
+                <li>Полная допечатная подготовка (Prepress) под требования типографии</li>
+              </ul>
+              <h4 class="service-card__result-label">Результат:</h4>
+              <p class="service-card__result-text">
+                Готовые печатные спуски и развёртки по штампу без риска технологического брака.
+              </p>
+            </div>
+
+            <button type="button" class="service-card__toggle" aria-expanded="false">Подробнее</button>
+          </article>
+
+          <!-- Услуга 03 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <img src="img/pixel_03.png" alt="03" class="service-card__num">
+              <h3 class="service-card__title">Многостраничная вёрстка и полиграфия</h3>
+              <p class="service-card__desc">
+                Вёрстка изданий и корпоративных материалов с акцентом на выверенную сетку, ритм и типографику.
+              </p>
+            </div>
+
+            <div class="service-card__details">
+              <h4 class="service-card__subtitle">Что входит:</h4>
+              <ul class="service-card__list">
+                <li>Журналы, лукбуки, каталоги продукции</li>
+                <li>Корпоративные и инвестиционные презентации (PDF 16:9)</li>
+                <li>Рабочие тетради, методические пособия, буклеты</li>
+                <li>Наружная реклама: фасадные вывески, баннеры, постеры, роллапы</li>
+              </ul>
+              <h4 class="service-card__result-label">Результат:</h4>
+              <p class="service-card__result-text">
+                Интерактивные или печатные PDF с правильными вылетами под обрез, цветоделением и настроенными стилями.
+              </p>
+            </div>
+
+            <button type="button" class="service-card__toggle" aria-expanded="false">Подробнее</button>
+          </article>
+
+          <!-- Услуга 04 -->
+          <article class="service-card">
+            <div class="service-card__top">
+              <img src="img/pixel_04.png" alt="04" class="service-card__num">
+              <h3 class="service-card__title">Авторская иллюстрация и мерч</h3>
+              <p class="service-card__desc">
+                Создание уникального графического контента с характером для брендов, одежды и коллекционных серий.
+              </p>
+            </div>
+
+            <div class="service-card__details">
+              <h4 class="service-card__subtitle">Что входит:</h4>
+              <ul class="service-card__list">
+                <li>Разработка персонажей (Character Design) и маскотов бренда</li>
+                <li>Принты для одежды и мерча: футболки, худи, шоперы, стикерпаки</li>
+                <li>Геймификация: коллекционные карточки, стикеры, игровые элементы интерфейса</li>
+                <li>Кастомный леттеринг и сюжетные иллюстрации под шелкографию</li>
+              </ul>
+              <h4 class="service-card__result-label">Результат:</h4>
+              <p class="service-card__result-text">
+                Чистый вектор без лишних опорных точек, разложенный по слоям под шелкографию, DTF или прямую печать.
+              </p>
+            </div>
+
+            <button type="button" class="service-card__toggle" aria-expanded="false">Подробнее</button>
+          </article>
+        </div>
+
+        <div class="services-cta">
+          <a href="#contacts" class="btn btn-outline services-cta__btn">Заказать проект</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ «ОТЗЫВЫ» -->
+    <section class="reviews" id="reviews">
+      <div class="reviews-header">
+        <p class="reviews-eyebrow">ОБРАТНАЯ СВЯЗЬ &amp; ДОВЕРИЕ</p>
+        <div class="reviews-banner-bar">
+          <img src="img/Pixel_reviews.png" alt="Отзывы" class="reviews-banner__img">
+        </div>
+        <p class="reviews-subtitle">
+          Реальный опыт взаимодействия: от&nbsp;сложных правок до&nbsp;срочных сдач за&nbsp;24&nbsp;часа
+        </p>
+      </div>
+
+      <div class="container">
+        <div class="reviews-slider">
+          <button type="button" class="reviews-arrow reviews-arrow--prev" id="reviewsPrev" aria-label="Предыдущий отзыв">
+            <svg viewBox="0 0 44 28" aria-hidden="true">
+              <path d="M42 11H16V4L2 14l14 10v-7h26z" />
+            </svg>
+          </button>
+
+          <div class="reviews-grid" id="reviewsGrid">
+            <!-- Отзыв 01 -->
+            <div class="review-item is-active">
+              <img src="img/pixel_01.png" alt="01" class="review-item__num">
+              <article class="review-card">
+                <img src="img/avatar-1.png" alt="liza0001st" class="review-card__avatar">
+                <h3 class="review-card__name">liza0001st</h3>
+                <div class="review-card__rating">
+                  <span class="review-card__score">5.0</span>
+                  <div class="review-card__stars" aria-label="Оценка 5 из 5">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                  </div>
+                </div>
+                <p class="review-card__category">АВТОРСКАЯ ГРАФИКА</p>
+                <p class="review-card__quote">
+                  Индивидуальный заказ на&nbsp;ручную графику карандашом в&nbsp;аниме-стилистике с&nbsp;проработкой штриха и&nbsp;характера персонажа. Иллюстрация принята с&nbsp;первого показа без единого замечания и&nbsp;доработок.
+                </p>
+              </article>
+            </div>
+
+            <!-- Отзыв 02 -->
+            <div class="review-item">
+              <img src="img/pixel_02.png" alt="02" class="review-item__num">
+              <article class="review-card">
+                <img src="img/avatar-2.png" alt="solomahaav" class="review-card__avatar">
+                <h3 class="review-card__name">solomahaav</h3>
+                <div class="review-card__rating">
+                  <span class="review-card__score">5.0</span>
+                  <div class="review-card__stars" aria-label="Оценка 5 из 5">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                  </div>
+                </div>
+                <p class="review-card__category">ИГРОВОЙ ДИЗАЙН</p>
+                <p class="review-card__quote">
+                  Задача была непростая: нужно было доработать поле по&nbsp;референсу, сохранить атмосферу и&nbsp;правильно расставить элементы. По&nbsp;ходу работы у&nbsp;меня самой менялось видение, поэтому правок было много. Марина спокойно всё воспринимала, внимательно вносила изменения и&nbsp;старалась понять нужный результат.
+                </p>
+                <p class="review-card__closing">
+                  В&nbsp;итоге получилось именно то, что я&nbsp;хотела. Спасибо за&nbsp;терпение!
+                </p>
+              </article>
+            </div>
+
+            <!-- Отзыв 03 -->
+            <div class="review-item">
+              <img src="img/pixel_03.png" alt="03" class="review-item__num">
+              <article class="review-card">
+                <img src="img/avatar-3.png" alt="andrey_astra" class="review-card__avatar">
+                <h3 class="review-card__name">andrey_astra</h3>
+                <div class="review-card__rating">
+                  <span class="review-card__score">5.0</span>
+                  <div class="review-card__stars" aria-label="Оценка 5 из 5">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.2,21.5 12,17.8 5.8,21.5 7.5,14.5 2,9.5 9,9"/></svg>
+                  </div>
+                </div>
+                <p class="review-card__category">КАСТОМНЫЙ ПРИНТ</p>
+                <p class="review-card__quote">
+                  Обратился со&nbsp;сложной и&nbsp;срочной задачей&nbsp;— создать за&nbsp;24&nbsp;часа уникальный подарок для актрисы, деликатно вплетя в&nbsp;буквы имени девять театральных пасхалок. Марина справилась на&nbsp;отлично: читаемость осталась идеальной, а&nbsp;печать легла без нареканий.
+                </p>
+                <p class="review-card__closing">
+                  Спасибо большое! Очень понравилось, подарок произвёл настоящий фурор.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <button type="button" class="reviews-arrow reviews-arrow--next" id="reviewsNext" aria-label="Следующий отзыв">
+            <svg viewBox="0 0 44 28" aria-hidden="true">
+              <path d="M2 11h26V4l14 10-14 10v-7H2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ «КОНТАКТЫ» -->
+    <section class="contacts" id="contacts">
+      <div class="contacts-header">
+        <img src="img/Pixel_contacts.png" alt="Контакты" class="contacts-banner__img">
+      </div>
+
+      <div class="container">
+        <div class="contacts-grid">
+          <!-- Левая карточка -->
+          <article class="contacts-card contacts-card--work">
+            <h3 class="contacts-card__title">Давайте работать вместе</h3>
+            <div class="contacts-card__text">
+              <p>Сейчас я в&nbsp;активном поиске постоянной работы.</p>
+              <p>Готова пройти интервью, выполнить тестовое задание.</p>
+            </div>
+
+            <div class="contacts-links">
+              <a href="https://t.me/Spa11ow" target="_blank" rel="noopener noreferrer" class="contacts-pill">
+                Telegram &bull; @Spa11ow
+              </a>
+              <button type="button" class="contacts-pill" id="copyEmailBtn" data-email="ms.kotelevskaya.m@mail.ru">
+                Email
+              </button>
+              <a href="https://www.behance.net/Spa11ow" target="_blank" rel="noopener noreferrer" class="contacts-pill">
+                Behance
+              </a>
+              <a href="https://vk.ru/pixel_des" target="_blank" rel="noopener noreferrer" class="contacts-pill">
+                VK
+              </a>
+              <a href="https://cloud.mail.ru/public/akSu/p5ya1mS5w" target="_blank" rel="noopener noreferrer" class="contacts-pill contacts-pill--accent">
+                Скачать портфолио
+              </a>
+            </div>
+          </article>
+
+          <!-- Правая карточка -->
+          <article class="contacts-card contacts-card--project">
+            <h3 class="contacts-card__title contacts-card__title--upper">НАЧАТЬ ПРОЕКТ</h3>
+            <p class="contacts-project-subtitle">
+              <strong>Обсудить задачу:</strong><br>
+              Расскажите о&nbsp;проекте или задайте вопрос&nbsp;&mdash; отвечу в&nbsp;течение дня, сориентирую по&nbsp;срокам и&nbsp;стоимости.
+            </p>
+
+            <div class="contacts-topics" role="group" aria-label="Направление проекта">
+              <button type="button" class="contacts-topic-btn" data-topic="Брендинг">Брендинг</button>
+              <button type="button" class="contacts-topic-btn" data-topic="Упаковка">Упаковка</button>
+              <button type="button" class="contacts-topic-btn" data-topic="Иллюстрации">Иллюстрации</button>
+              <button type="button" class="contacts-topic-btn" data-topic="Полиграфия">Полиграфия</button>
+              <button type="button" class="contacts-topic-btn" data-topic="Другое">Другое</button>
+            </div>
+
+            <form class="contacts-form" id="contactsForm" hidden>
+              <label class="contacts-field">
+                <span class="contacts-field__label">Имя:</span>
+                <input type="text" name="name" class="contacts-field__input" placeholder="Как к вам обращаться?" required>
+              </label>
+
+              <label class="contacts-field">
+                <span class="contacts-field__label">Контакты для связи:</span>
+                <input type="text" name="contact" class="contacts-field__input" placeholder="Telegram(@username); Email" required>
+              </label>
+
+              <label class="contacts-field contacts-field--textarea">
+                <span class="contacts-field__label">О задаче:</span>
+                <textarea name="task" class="contacts-field__textarea" placeholder="Кратко о продукте, сроках или ссылки на референсы/ТЗ" required></textarea>
+              </label>
+
+              <div class="contacts-form__actions">
+                <button type="submit" class="contacts-submit-btn">Отправить заявку</button>
+              </div>
+              <p class="contacts-form__status" id="contactsFormStatus" hidden></p>
+            </form>
+          </article>
+        </div>
+
+        <div class="contacts-footer">
+          <img src="img/pixel-fly.png" alt="Pixel" class="contacts-mascot">
+          <p class="contacts-motto">
+            умеет взлетать.<br>
+            Я&nbsp;&mdash; тоже.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ САЙТА -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="footer-logo" aria-label="Наверх">
+        <img src="img/pixel-logo.png" alt="Pixel" class="footer-logo__img">
+      </a>
+
+      <p class="footer-copy">
+        <span class="footer-copy__mark">&copy;</span> 2026 Марина Котелевская<span class="footer-copy__role"> &bull; Графический дизайнер</span>
+      </p>
+
+      <div class="footer-socials">
+        <a href="https://t.me/Spa11ow" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Telegram">
+          <img src="img/pixel_TG.jpg" alt="Telegram" class="footer-social-img">
+        </a>
+        <a href="https://e.mail.ru/compose/?to=ms.kotelevskaya.m@mail.ru" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Написать на Email">
+          <img src="img/pixel_mail.jpg" alt="Email" class="footer-social-img">
+        </a>
+        <a href="https://vk.ru/pixel_des" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="VK">
+          <img src="img/pixel_vk.jpg" alt="VK" class="footer-social-img">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО КЕЙСА -->
+  <div class="work-modal" id="workModal" hidden aria-modal="true" role="dialog">
+    <div class="work-modal__backdrop" id="workModalBackdrop"></div>
+    <div class="work-modal__dialog">
+      <button
+        type="button"
+        class="work-modal__close"
+        id="workModalClose"
+        aria-label="Закрыть проект"
+      >
+        ×
+      </button>
+
+      <div class="work-modal__top">
+        <div class="work-modal__cover-card">
+          <div class="work-modal__cat" id="modalCategory">
+            <span class="work-card__dot"></span>
+            <span id="modalCategoryText">Айдентика.Лого</span>
+          </div>
+          <div class="work-modal__cover-media" id="modalCover"></div>
+        </div>
+
+        <div class="work-modal__desc-card">
+          <h3 class="work-modal__title" id="modalTitle">Название проекта</h3>
+          <div class="work-modal__text" id="modalFullDesc"></div>
+        </div>
+      </div>
+
+      <div class="work-modal__gallery" id="modalGallery"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
