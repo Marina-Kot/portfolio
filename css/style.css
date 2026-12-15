@@ -3856,8 +3856,10 @@ body.is-work-modal-open .works-nav-arrow {
   }
 
   .about-header {
-    align-items: flex-start;
-    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
   }
 
   /* Плашка «ОБО МНЕ» — чуть крупнее, по центру и с более мягкой подсветкой */
@@ -3866,24 +3868,12 @@ body.is-work-modal-open .works-nav-arrow {
     width: 100%;
     max-width: 390px;
     margin: 0 auto;
-    filter: drop-shadow(0 0 10px rgba(139, 26, 43, 0.35)) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.35));
+    filter: drop-shadow(0 0 8px rgba(139, 26, 43, 0.24)) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.35));
   }
 
-  .about-heading-strong {
-    width: 260px;
-    max-width: 100%;
-    margin-top: 14px;
-  }
-
- /* «Точная реализация.» под «Сильной базой.» — покрупнее и справа */
+  .about-heading-strong,
   .about-mobile-implementation {
-    display: block;
-    width: 340px;
-    max-width: 100%;
-    height: auto;
-    margin-top: -10px;
-    margin-left: auto;
-    margin-right: 0;
+    display: none;
   }
 
   .about-footer-img-wrap {
@@ -3944,7 +3934,7 @@ body.is-work-modal-open .works-nav-arrow {
     line-height: 1.45;
   }
 
- .about-list li::before {
+  .about-list li::before {
     width: 20px;
     height: 20px;
     top: 3px;
@@ -3967,7 +3957,7 @@ body.is-work-modal-open .works-nav-arrow {
     margin-right: 0;
   }
 
- .about-list li:last-child {
+  .about-list li:last-child {
     margin-bottom: 4px;
   }
 
@@ -5093,5 +5083,34 @@ body.is-work-modal-open .works-nav-arrow {
     height: 26px;
     width: auto;
     display: block;
+  }
+
+  /* Компактный низ карточки и кнопка «Читать описание» по центру */
+  .work-card--featured-mobile .work-card__body {
+    padding-top: 10px !important;
+    padding-bottom: 18px !important;
+  }
+
+  .work-card--featured-mobile .work-card__title {
+    margin-bottom: 6px !important;
+  }
+
+  .work-card--featured-mobile .work-card__mobile-desc-wrap {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    transform: none !important;
+  }
+
+  .work-card--featured-mobile .work-card__desc-toggle {
+    margin: 0 auto !important;
+    transform: none !important;
+  }
+
+  .work-card--featured-mobile .work-card__mobile-full-desc {
+    width: 100%;
+    text-align: left;
   }
 }

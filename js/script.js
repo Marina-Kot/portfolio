@@ -52,6 +52,16 @@ document.querySelectorAll('.nav-link').forEach((link) => {
       : project.title;
   }
 
+  const MOBILE_CATEGORY_LABELS = {
+    'theater-merch': 'Кастомная типографика'
+  };
+
+  function getCardCategoryLabel(project) {
+    return mobileQuery.matches && MOBILE_CATEGORY_LABELS[project.id]
+      ? MOBILE_CATEGORY_LABELS[project.id]
+      : project.categoryLabel;
+  }
+
   const WORKS_DATA = [
     {
       id: 'submarine',
@@ -70,8 +80,8 @@ document.querySelectorAll('.nav-link').forEach((link) => {
       coverLabel: 'Submarine — обложка',
       gallery: [
         { src: 'img/work-submarine_mokup1.png', alt: 'Мокап банки Submarine 1' },
-        { src: 'img/work-submarine_mokup2.jpg', alt: 'Мокап банки Submarine 2' },
-        { src: 'img/work-submarine_mokup3.jpg', alt: 'Мокап банки Submarine 3' },
+        { src: 'img/work-submarine_mokup2.png', alt: 'Мокап банки Submarine 2' },
+        { src: 'img/work-submarine_mokup3.png', alt: 'Мокап банки Submarine 3' },
         { src: 'img/work-submarine_mokup4.png', alt: 'Мокап банки Submarine 4' }
       ]
     },
@@ -2055,7 +2065,7 @@ document.querySelectorAll('.nav-link').forEach((link) => {
       <div class="${mediaClasses}">
         <div class="work-card__top">
           <span class="work-card__dot"></span>
-          <span>${project.categoryLabel}</span>
+          <span>${getCardCategoryLabel(project)}</span>
         </div>
         <div class="work-card__img-wrap">
           ${mediaContent}
@@ -2189,6 +2199,10 @@ document.querySelectorAll('.nav-link').forEach((link) => {
         const titleEl = card.querySelector('.work-card__title');
         if (project && titleEl) {
           titleEl.textContent = getCardTitle(project);
+        }
+        const catEl = card.querySelector('.work-card__top span:last-child');
+        if (project && catEl) {
+          catEl.textContent = getCardCategoryLabel(project);
         }
       });
   });
