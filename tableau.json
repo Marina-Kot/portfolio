@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "api_version": 1,
+  "layout": {
+    "logo": "https://marina-kot.github.io/portfolio/img/pixel-logo.png",
+    "color": "#2e2e2e",
+    "show_title": false
+  }
+}
